@@ -23,4 +23,17 @@
 ### Redstone Engine
 ![image](https://github.com/Joeywac42/tinkerer/assets/112514965/9683cde1-5289-42a1-8050-3460402cd4bc)
 
+### Clockwork Mechanism
+![image](https://github.com/Joeywac42/tinkerer/assets/112514965/7407ad86-db7e-44cf-8a70-2b9cb95f9810)
+
+***
+
+### Pneumatic Mechanism
+![image](https://github.com/Joeywac42/tinkerer/assets/112514965/edd9c52b-5c77-4a0d-9acb-8a39d229502e)
+
+***
+
+### Gyroscope Mechanism
+![image](https://github.com/Joeywac42/tinkerer/assets/112514965/f6cd3417-6645-4ff5-b63c-8c9127454f62)
+
 ***
