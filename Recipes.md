@@ -1,7 +1,9 @@
 ## This shows you how to craft all the different recipes for The Tinkerer origin!
 
 ### Copper Gear
-![image](https://github.com/Joeywac42/tinkerer/assets/112514965/fd8a519c-d64c-4776-876f-30db3c85da02)
+![image](https://github.com/Joeywac42/tinkerer/assets/112514965/fd8a519c-d64c-4776-876f-30db3c85da02) -> 
+![image](https://github.com/Joeywac42/tinkerer/assets/112514965/7c5fc91e-ae23-4433-91bb-bb4d645bd7b2)
+
 
 ***
 
