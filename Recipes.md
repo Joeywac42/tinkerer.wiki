@@ -1,1 +1,1 @@
-Welcome to the tinkerer wiki!
+This shows you how to craft all the different recipes for The Tinkerer origin!
