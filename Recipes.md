@@ -28,6 +28,8 @@
 ![image](https://github.com/Joeywac42/tinkerer/assets/112514965/9683cde1-5289-42a1-8050-3460402cd4bc) -> 
 ![image](https://github.com/Joeywac42/tinkerer/assets/112514965/3fbeb83e-cab7-46d9-a218-076f14d6d738)
 
+***
+
 ### Clockwork Mechanism
 ![image](https://github.com/Joeywac42/tinkerer/assets/112514965/7407ad86-db7e-44cf-8a70-2b9cb95f9810) -> 
 ![image](https://github.com/Joeywac42/tinkerer/assets/112514965/ca70115b-90f9-47a1-95ea-7b0fbf8b8dda)
