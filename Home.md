@@ -6,4 +6,4 @@ Gadgets are item-based devices that perform different functions, give people abi
 
 Machines are block-based devices that must be built and then activated with a Redstone Engine. Machines perform larger tasks such as mining, enchanting and changing the weather!
 
-If you want to get started with the origin, then you're going to need to look at the Recipes!
+If you want to get started with the origin, then you're going to need to look at the [Recipes](https://github.com/Joeywac42/tinkerer/wiki/Recipes)!
