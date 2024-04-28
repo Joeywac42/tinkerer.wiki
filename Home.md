@@ -1,4 +1,4 @@
-Welcome to the Tinkerer Wiki!
+## Welcome to the Tinkerer Wiki!
 
 The Tinkerer Origin has 2 primary functions. Making [Gadgets](https://github.com/Joeywac42/tinkerer/wiki/Gadgets) and building [Machines](https://github.com/Joeywac42/tinkerer/wiki/Machines). 
 
